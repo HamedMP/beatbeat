@@ -24,3 +24,6 @@ ml/output/
 # IDE
 .vscode/
 .idea/
+
+# Slides (separate repo)
+slides/
