@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PulseCheck — Results</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-container": "#555359",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed-dim": "#c9c5cd",
+              "surface-variant": "#e4e1e6",
+              "on-secondary-fixed": "#241434",
+              "inverse-primary": "#cec2db",
+              "secondary": "#6a577b",
+              "on-primary-fixed": "#20182a",
+              "on-secondary-fixed-variant": "#523f62",
+              "surface-container-high": "#eae7ec",
+              "secondary-fixed": "#f0dbff",
+              "surface-container-lowest": "#ffffff",
+              "secondary-fixed-dim": "#d6bee8",
+              "surface-container-low": "#f5f2f7",
+              "surface-container": "#f0edf2",
+              "on-primary-fixed-variant": "#4c4357",
+              "surface-container-highest": "#e4e1e6",
+              "on-secondary": "#ffffff",
+              "on-surface": "#1b1b1f",
+              "tertiary-container": "#ccc7cf",
+              "surface-tint": "#645a70",
+              "on-tertiary-fixed-variant": "#48464c",
+              "surface-dim": "#dcd9de",
+              "secondary-container": "#edd4ff",
+              "outline": "#7b757d",
+              "on-tertiary-fixed": "#1c1b20",
+              "on-error": "#ffffff",
+              "inverse-surface": "#303034",
+              "on-primary": "#ffffff",
+              "on-background": "#1b1b1f",
+              "primary-fixed-dim": "#cec2db",
+              "on-secondary-container": "#6d597d",
+              "outline-variant": "#ccc4cd",
+              "primary-container": "#d1c4dd",
+              "surface-bright": "#fbf8fd",
+              "primary-fixed": "#ebddf7",
+              "tertiary-fixed": "#e6e1e9",
+              "background": "#fbf8fd",
+              "on-primary-container": "#5a5065",
+              "error": "#ba1a1a",
+              "inverse-on-surface": "#f3f0f5",
+              "surface": "#fbf8fd",
+              "on-error-container": "#93000a",
+              "on-surface-variant": "#4a454d",
+              "tertiary": "#605d64",
+              "primary": "#645a70",
+              "error-container": "#ffdad6"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .aura-gradient {
+        background: linear-gradient(135deg, #645a70 0%, #d1c4dd 100%);
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #fbf8fd;
+        color: #1b1b1f;
+      }
+      h1, h2, h3 {
+        font-family: 'Manrope', sans-serif;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full flex justify-between items-center px-6 h-16 bg-[#fbf8fd]/80 backdrop-blur-xl z-50 shadow-sm shadow-[#1b1b1f]/5 transition-colors">
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full text-[#645a70] hover:bg-[#e4e1e6] transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<span class="text-xl font-extrabold text-[#645a70] tracking-tighter font-['Manrope']">PulseCheck</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden active:scale-95 duration-200 cursor-pointer border-2 border-primary-container">
+<img alt="User" class="w-full h-full object-cover" data-alt="close-up portrait of a serene person with soft lighting and lavender colored background textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBubH2csexfmQ86PHMWeP4IpknSK3WBTvQqj0xVp2emasyOy2sxm7z2jbK7aiD2TjC8xPKpoWCGA8f6cTwIKgM2dbP30pPYr1TBVdTXsJxakL1AGIxJ1EMQ36vR-kXWGOelzXOksdyY649XqUssR17w_iiBOKZQuElYX-irOAWQvYwIkELde8jsCD5BlVbWAaNcwR1MYOnuOO14YQuS4x69qRnbWDu5NwoPSLVyoXqWZJigFE7Og-lYkV9REt4YhTfRFJ_0AGb9X0Q"/>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+<!-- Result Header: Aura Style -->
+<div class="mb-12 text-left">
+<div class="inline-flex items-center px-4 py-1.5 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[11px] font-medium uppercase tracking-widest mb-6">
+                Classification Complete
+            </div>
+<h1 class="text-4xl md:text-5xl font-extrabold text-primary tracking-tight mb-4 leading-tight">
+                Arrhythmia Detected
+            </h1>
+<p class="text-lg text-on-surface-variant leading-relaxed max-w-lg">
+                Your heartbeat shows signs of an irregular rhythm. While not an emergency, it's important to have this reviewed by a clinician.
+            </p>
+</div>
+<!-- Bento Grid for Results Details -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-12">
+<!-- ECG Visualization Card -->
+<div class="md:col-span-2 bg-surface-container-low rounded-lg p-6 flex flex-col gap-6">
+<div class="flex justify-between items-center">
+<span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant opacity-60">Heart Rhythm Pattern</span>
+<span class="flex items-center gap-1 text-xs font-semibold text-primary">
+<span class="material-symbols-outlined text-sm" data-icon="timer">timer</span> 30s Recording
+                    </span>
+</div>
+<div class="h-32 w-full flex items-end gap-1 px-2 overflow-hidden">
+<!-- Symbolic EKG visualization -->
+<div class="flex-1 bg-primary/20 rounded-t-sm h-12"></div>
+<div class="flex-1 bg-primary/20 rounded-t-sm h-16"></div>
+<div class="flex-1 bg-primary/40 rounded-t-sm h-28"></div>
+<div class="flex-1 bg-primary/20 rounded-t-sm h-14"></div>
+<div class="flex-1 bg-primary/20 rounded-t-sm h-10"></div>
+<div class="flex-1 bg-primary/20 rounded-t-sm h-20"></div>
+<div class="flex-1 bg-primary/60 rounded-t-sm h-32"></div>
+<div class="flex-1 bg-primary/20 rounded-t-sm h-18"></div>
+<div class="flex-1 bg-primary/20 rounded-t-sm h-12"></div>
+<div class="flex-1 bg-primary/30 rounded-t-sm h-24"></div>
+<div class="flex-1 bg-primary/20 rounded-t-sm h-10"></div>
+<div class="flex-1 bg-primary/20 rounded-t-sm h-14"></div>
+<div class="flex-1 bg-primary/50 rounded-t-sm h-30"></div>
+<div class="flex-1 bg-primary/20 rounded-t-sm h-16"></div>
+<div class="flex-1 bg-primary/20 rounded-t-sm h-12"></div>
+<div class="flex-1 bg-primary/20 rounded-t-sm h-18"></div>
+<div class="flex-1 bg-primary/70 rounded-t-sm h-32"></div>
+<div class="flex-1 bg-primary/20 rounded-t-sm h-14"></div>
+</div>
+</div>
+<!-- Health Insight Card 1 -->
+<div class="bg-surface-container-highest/40 backdrop-blur-sm rounded-lg p-6 flex flex-col">
+<span class="material-symbols-outlined text-primary mb-4" data-icon="water_drop">water_drop</span>
+<h3 class="text-lg font-bold text-primary mb-2">Next Steps</h3>
+<p class="text-sm text-on-surface-variant">Stay hydrated and avoid caffeine to help stabilize your heart rate while waiting for clinical review.</p>
+</div>
+<!-- Health Insight Card 2 -->
+<div class="bg-surface-container-highest/40 backdrop-blur-sm rounded-lg p-6 flex flex-col">
+<span class="material-symbols-outlined text-primary mb-4" data-icon="medical_services">medical_services</span>
+<h3 class="text-lg font-bold text-primary mb-2">Clinical Note</h3>
+<p class="text-sm text-on-surface-variant">Sharing this report with a Kry clinician allows for a professional diagnosis and care plan.</p>
+</div>
+</div>
+<!-- Action Section -->
+<div class="flex flex-col gap-4">
+<button class="aura-gradient w-full py-5 rounded-lg flex items-center justify-center gap-3 text-white font-bold text-lg shadow-lg shadow-primary/20 active:scale-[0.98] transition-all">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+                Send to Kry
+            </button>
+<button class="w-full py-5 rounded-lg flex items-center justify-center gap-3 bg-secondary-container text-on-secondary-container font-bold text-lg active:scale-[0.98] transition-all">
+<span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+                Save to History
+            </button>
+</div>
+<!-- Editorial/Info Section -->
+<div class="mt-20 pt-10 border-t-0 border-transparent">
+<div class="bg-surface-container-low p-8 rounded-lg relative overflow-hidden">
+<div class="relative z-10 max-w-md">
+<h4 class="text-xl font-bold text-primary mb-4 tracking-tight">Understanding Your Results</h4>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6">
+                        An arrhythmia is an abnormality in the heart's rhythm. It may be too fast, too slow, or irregular. Most are harmless, but some require medical management.
+                    </p>
+<a class="text-primary font-bold text-sm inline-flex items-center gap-2 group" href="#">
+                        Learn more about arrhythmia 
+                        <span class="material-symbols-outlined text-base group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<!-- Abstract visual element -->
+<div class="absolute -right-10 -bottom-10 w-48 h-48 bg-primary-container/30 rounded-full blur-3xl"></div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-[#fbf8fd]/80 backdrop-blur-xl rounded-t-[2rem] shadow-[0_-4px_24px_rgba(27,27,31,0.06)]">
+<a class="flex flex-col items-center justify-center bg-[#edd4ff] text-[#6d597d] rounded-full px-5 py-1.5 active:scale-90 duration-200 transition-opacity" href="#">
+<span class="material-symbols-outlined" data-icon="favorite" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest mt-0.5">Vitals</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#645a70] opacity-70 hover:opacity-100 transition-opacity active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest mt-0.5">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#645a70] opacity-70 hover:opacity-100 transition-opacity active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest mt-0.5">Insights</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#645a70] opacity-70 hover:opacity-100 transition-opacity active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest mt-0.5">Profile</span>
+</a>
+</nav>
+</body></html>

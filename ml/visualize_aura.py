@@ -287,6 +287,8 @@ def plot_label_examples():
 
 
 def plot_spectrogram_comparison():
+    from matplotlib.colors import LinearSegmentedColormap
+
     val_ds = load_split(DATA_DIR, "val", batch_size=1)
 
     healthy_spec = unhealthy_spec = None
@@ -298,21 +300,48 @@ def plot_spectrogram_comparison():
         if healthy_spec is not None and unhealthy_spec is not None:
             break
 
-    fig, axes = plt.subplots(1, 2, figsize=(14, 4.5))
+    # Log-scale for visibility + clip to useful range
+    healthy_log = np.log1p(healthy_spec).T
+    unhealthy_log = np.log1p(unhealthy_spec).T
+
+    # Focus on lower frequencies where heart sounds live (bottom 20 bins)
+    freq_cutoff = 20
+    healthy_log = healthy_log[:freq_cutoff, :]
+    unhealthy_log = unhealthy_log[:freq_cutoff, :]
+
+    # Custom colormap: surface -> lavender -> deep purple
+    aura_cmap = LinearSegmentedColormap.from_list("aura", [
+        SURFACE_LOW, "#e8ddf5", "#d1c4dd", "#b09cc4", "#8b6fa0",
+        PRIMARY, "#4a3d5c", "#2d2340",
+    ])
+
+    vmin = 0
+    vmax = max(healthy_log.max(), unhealthy_log.max()) * 0.7
+
+    fig, axes = plt.subplots(1, 2, figsize=(16, 6))
     fig.suptitle("Heart Sound Spectrograms", fontsize=22, fontweight="600",
                  color=PRIMARY, y=1.02)
 
+    # Healthy
     ax = axes[0]
-    ax.imshow(healthy_spec.T, aspect="auto", origin="lower", cmap="Purples")
-    ax.set_title("Healthy Heart Sound", fontsize=13, color=HEALTHY_COLOR, pad=12)
-    ax.set_xlabel("Time Frame")
-    ax.set_ylabel("Frequency Bin")
+    im = ax.imshow(healthy_log, aspect="auto", origin="lower", cmap=aura_cmap,
+                   vmin=vmin, vmax=vmax, interpolation="bilinear")
+    ax.set_title("Healthy Heart Sound", fontsize=14, color=HEALTHY_COLOR, pad=14)
+    ax.set_xlabel("Time (frames)", fontsize=11)
+    ax.set_ylabel("Frequency (bins)", fontsize=11)
 
+    # Unhealthy
     ax = axes[1]
-    ax.imshow(unhealthy_spec.T, aspect="auto", origin="lower", cmap="Purples")
-    ax.set_title("Unhealthy Heart Sound", fontsize=13, color=RISK_COLOR, pad=12)
-    ax.set_xlabel("Time Frame")
-    ax.set_ylabel("Frequency Bin")
+    ax.imshow(unhealthy_log, aspect="auto", origin="lower", cmap=aura_cmap,
+              vmin=vmin, vmax=vmax, interpolation="bilinear")
+    ax.set_title("Unhealthy Heart Sound", fontsize=14, color=RISK_COLOR, pad=14)
+    ax.set_xlabel("Time (frames)", fontsize=11)
+    ax.set_ylabel("Frequency (bins)", fontsize=11)
+
+    # Shared colorbar
+    cbar = fig.colorbar(im, ax=axes, fraction=0.02, pad=0.04)
+    cbar.set_label("Log intensity", fontsize=10, color=ON_SURFACE_MUTED)
+    cbar.ax.tick_params(colors=ON_SURFACE_MUTED)
 
     plt.tight_layout(pad=2.0)
     path = os.path.join(PLOTS_DIR, "spectrogram_comparison_aura.png")

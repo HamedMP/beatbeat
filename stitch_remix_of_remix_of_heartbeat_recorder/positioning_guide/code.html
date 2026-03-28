@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PulseCheck - Positioning Guide</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed-variant": "#48464c",
+              "secondary": "#6a577b",
+              "background": "#fbf8fd",
+              "on-background": "#1b1b1f",
+              "surface-container": "#f0edf2",
+              "on-primary-fixed": "#20182a",
+              "primary": "#645a70",
+              "inverse-on-surface": "#f3f0f5",
+              "outline": "#7b757d",
+              "surface-container-high": "#eae7ec",
+              "on-surface-variant": "#4a454d",
+              "on-primary-fixed-variant": "#4c4357",
+              "surface-dim": "#dcd9de",
+              "primary-fixed-dim": "#cec2db",
+              "secondary-container": "#edd4ff",
+              "on-secondary-fixed-variant": "#523f62",
+              "surface": "#fbf8fd",
+              "on-tertiary": "#ffffff",
+              "tertiary-container": "#ccc7cf",
+              "on-surface": "#1b1b1f",
+              "on-tertiary-container": "#555359",
+              "surface-container-lowest": "#ffffff",
+              "inverse-surface": "#303034",
+              "tertiary-fixed": "#e6e1e9",
+              "tertiary": "#605d64",
+              "on-secondary-container": "#6d597d",
+              "surface-container-low": "#f5f2f7",
+              "on-primary-container": "#5a5065",
+              "surface-bright": "#fbf8fd",
+              "primary-container": "#d1c4dd",
+              "on-secondary-fixed": "#241434",
+              "primary-fixed": "#ebddf7",
+              "tertiary-fixed-dim": "#c9c5cd",
+              "secondary-fixed-dim": "#d6bee8",
+              "surface-container-highest": "#e4e1e6",
+              "surface-variant": "#e4e1e6",
+              "on-tertiary-fixed": "#1c1b20",
+              "on-secondary": "#ffffff",
+              "error-container": "#ffdad6",
+              "surface-tint": "#645a70",
+              "on-error": "#ffffff",
+              "on-error-container": "#93000a",
+              "outline-variant": "#ccc4cd",
+              "inverse-primary": "#cec2db",
+              "error": "#ba1a1a",
+              "on-primary": "#ffffff",
+              "secondary-fixed": "#f0dbff"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-card {
+        background: rgba(251, 248, 253, 0.6);
+        backdrop-filter: blur(20px);
+      }
+      .aura-gradient {
+        background: linear-gradient(135deg, #645a70 0%, #d1c4dd 100%);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-surface antialiased min-h-screen flex flex-col">
+<!-- TopAppBar - Suppressed for focused journey as per rule (Task-Focused) -->
+<header class="sticky top-0 z-50 w-full bg-[#fbf8fd]/80 backdrop-blur-xl flex items-center justify-between px-6 py-6">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-low hover:opacity-80 transition-opacity active:scale-95">
+<span class="material-symbols-outlined text-primary">close</span>
+</button>
+<div class="font-headline font-bold text-lg text-primary tracking-tight">Step 1: Positioning</div>
+<div class="w-10"></div> <!-- Spacer for balance -->
+</header>
+<main class="flex-grow flex flex-col px-8 pb-32 max-w-2xl mx-auto w-full">
+<!-- Instructional Header Section -->
+<section class="mt-8 mb-12">
+<h1 class="font-headline font-extrabold text-4xl text-primary tracking-tighter leading-tight mb-4">
+                Position for <br/>Precision.
+            </h1>
+<p class="text-on-surface-variant text-lg leading-relaxed">
+                For the most accurate scan, we need to sense your heart's micro-rhythms through your chest wall.
+            </p>
+</section>
+<!-- Visual Guide Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Main Illustration Card -->
+<div class="md:col-span-2 relative aspect-[4/3] rounded-xl overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover mix-blend-multiply opacity-80" data-alt="Minimalist clean photo of a person holding a smartphone horizontally against the center of their chest, soft clinical lighting, airy atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBShrjEhUyyC9lhDcwuxEyxLdmeArQM0-LvbYrLGDcOS7u5S_6dDWU3VnCoPeLCpJ1wkG5SwRh5Vb2TngPpm5JQ2Nlnspe8r6ts-KrB1UhjbrbBxFeWHtclnrJ3O-svgZ7AgbfQi-bxnFS-rzkeSoip9jyoQldsvSr_b9X23THgy6_Xrxh7stxLtb7Be-Zvn_H2OvvQQn5_fYj-FRh355d7J1kHHKVZYu52CDnlv99ez_Zr3G3pU7hl1ZSrtP-jLXwztE0hJyCHzRM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-transparent to-transparent"></div>
+<!-- Positioning Overlay -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="w-48 h-48 border-2 border-dashed border-primary/30 rounded-full flex items-center justify-center">
+<div class="w-32 h-32 border-4 border-primary/20 rounded-full animate-pulse"></div>
+</div>
+</div>
+</div>
+<!-- Detail Instruction 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl flex gap-4 items-start shadow-sm shadow-[#1b1b1f]/5">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-primary mb-1">Center Chest</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Place the back of your phone directly against your skin or thin clothing at the center of your breastbone.</p>
+</div>
+</div>
+<!-- Detail Instruction 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl flex gap-4 items-start shadow-sm shadow-[#1b1b1f]/5">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container" style="font-variation-settings: 'FILL' 1;">air</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-primary mb-1">Breathe Softly</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Sit still and maintain steady, quiet breaths. Avoid talking or sudden movements during the 30-second window.</p>
+</div>
+</div>
+</div>
+<!-- Tip Card -->
+<div class="mt-10 p-6 rounded-xl bg-primary-fixed/30 border border-outline-variant/20">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-primary text-sm">info</span>
+<span class="font-label text-xs uppercase tracking-widest font-semibold text-primary">Pro Tip</span>
+</div>
+<p class="text-on-primary-fixed-variant text-sm">
+                Ensure your phone is out of its case if it's thick or has a textured back for optimal sensor contact.
+            </p>
+</div>
+</main>
+<!-- Fixed Action Bar -->
+<div class="fixed bottom-0 left-0 w-full p-8 flex flex-col items-center bg-gradient-to-t from-background via-background/90 to-transparent">
+<button class="aura-gradient w-full max-w-md py-5 rounded-full text-on-primary font-headline font-bold text-lg shadow-xl shadow-primary/20 hover:opacity-90 transition-opacity active:scale-95 flex items-center justify-center gap-3">
+            Got it, start scan
+            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<p class="mt-4 font-label text-[10px] uppercase tracking-tighter text-on-surface-variant/60">
+            PulseCheck Clinical Interface v4.2
+        </p>
+</div>
+<!-- BottomNavBar - Suppressed for focus state -->
+</body></html>

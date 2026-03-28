@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=800, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-container": "#555359",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed-dim": "#c9c5cd",
+              "surface-variant": "#e4e1e6",
+              "on-secondary-fixed": "#241434",
+              "inverse-primary": "#cec2db",
+              "secondary": "#6a577b",
+              "on-primary-fixed": "#20182a",
+              "on-secondary-fixed-variant": "#523f62",
+              "surface-container-high": "#eae7ec",
+              "secondary-fixed": "#f0dbff",
+              "surface-container-lowest": "#ffffff",
+              "secondary-fixed-dim": "#d6bee8",
+              "surface-container-low": "#f5f2f7",
+              "surface-container": "#f0edf2",
+              "on-primary-fixed-variant": "#4c4357",
+              "surface-container-highest": "#e4e1e6",
+              "on-secondary": "#ffffff",
+              "on-surface": "#1b1b1f",
+              "tertiary-container": "#ccc7cf",
+              "surface-tint": "#645a70",
+              "on-tertiary-fixed-variant": "#48464c",
+              "surface-dim": "#dcd9de",
+              "secondary-container": "#edd4ff",
+              "outline": "#7b757d",
+              "on-tertiary-fixed": "#1c1b20",
+              "on-error": "#ffffff",
+              "inverse-surface": "#303034",
+              "on-primary": "#ffffff",
+              "on-background": "#1b1b1f",
+              "primary-fixed-dim": "#cec2db",
+              "on-secondary-container": "#6d597d",
+              "outline-variant": "#ccc4cd",
+              "primary-container": "#d1c4dd",
+              "surface-bright": "#fbf8fd",
+              "primary-fixed": "#ebddf7",
+              "tertiary-fixed": "#e6e1e9",
+              "background": "#fbf8fd",
+              "on-primary-container": "#5a5065",
+              "error": "#ba1a1a",
+              "inverse-on-surface": "#f3f0f5",
+              "surface": "#fbf8fd",
+              "on-error-container": "#93000a",
+              "on-surface-variant": "#4a454d",
+              "tertiary": "#605d64",
+              "primary": "#645a70",
+              "error-container": "#ffdad6"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .editorial-shadow {
+        box-shadow: 0 4px 24px rgba(27, 27, 31, 0.04);
+      }
+      .glass-card {
+        backdrop-filter: blur(20px);
+        background: rgba(251, 248, 253, 0.8);
+      }
+      .aura-gradient {
+        background: linear-gradient(135deg, #645a70 0%, #d1c4dd 100%);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-background min-h-screen flex flex-col">
+<!-- TopAppBar - Suppressed due to Task-Focused Intent (Back action implies temporary departure) -->
+<header class="fixed top-0 w-full flex justify-between items-center px-6 h-16 bg-[#fbf8fd]/80 backdrop-blur-xl z-50">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-variant transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-on-surface-variant">close</span>
+</button>
+<h1 class="font-headline font-bold tracking-tight text-xl text-[#645a70]">PulseCheck</h1>
+<div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close-up portrait of a professional man with a friendly expression in a modern setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjgzv68dFeP2Jjv3E9oMOLn9mBlvg13mBvy-CEiF4B4I0tVIGiODMM-i0hq6fpJQSJzvUQbpuOACVxu1gLx9fulUPYwN74_oqBKxTpeFXpQA3pllTd6OJtvoL-X5imeWtvspL_wMbznW6k5AUCSTVHVoe8q9wk7V2DqQAh2sqEdt10ptBCZZuadEN_dVPi39q2I7a0F-nGNqqTSiaGKeKDY1IiNBj_1_m8cwnibdQKPWn4uAZbzLo4Dy9abG2yR6N81aabyIl7ypg"/>
+</div>
+</header>
+<main class="flex-grow pt-24 pb-32 px-6 max-w-2xl mx-auto w-full">
+<!-- Result Hero Section -->
+<section class="text-center mb-12">
+<div class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-surface-container-low mb-6">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'wght' 300;">clinical_notes</span>
+</div>
+<h2 class="font-headline text-4xl font-extrabold tracking-tight text-on-surface mb-4">Analysis Inconclusive</h2>
+<p class="text-on-surface-variant leading-relaxed text-lg max-w-md mx-auto">
+                Our AI was unable to definitively classify your heart rhythm at this time. This can happen due to minor fluctuations or sensor interference.
+            </p>
+</section>
+<!-- Status Card -->
+<div class="bg-surface-container-low rounded-lg p-6 mb-8 flex items-center gap-4">
+<div class="bg-secondary-fixed p-3 rounded-full">
+<span class="material-symbols-outlined text-on-secondary-fixed text-xl">schedule</span>
+</div>
+<div>
+<p class="font-label text-xs uppercase tracking-widest text-on-surface-variant opacity-70 mb-0.5">Current Status</p>
+<p class="font-semibold text-on-surface">Saved as pending review in history</p>
+</div>
+</div>
+<!-- Professional Recommendation Block (Asymmetric Editorial Style) -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start mb-12">
+<div class="md:col-span-7">
+<h3 class="font-headline text-2xl font-bold text-on-surface mb-4">What happens next?</h3>
+<p class="text-on-surface-variant leading-relaxed mb-6">
+                    Professional review is recommended for clarity. A certified cardiologist can analyze the raw waveform data to provide a definitive diagnosis.
+                </p>
+<div class="space-y-4">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<div>
+<p class="font-semibold text-on-surface">Digital Referral</p>
+<p class="text-sm text-on-surface-variant">Instant transfer of your ECG recording to Kry specialists.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<div>
+<p class="font-semibold text-on-surface">24h Response</p>
+<p class="text-sm text-on-surface-variant">Receive a detailed medical report within one business day.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="md:col-span-5">
+<div class="bg-surface-container-lowest editorial-shadow rounded-lg p-1 overflow-hidden">
+<img class="w-full aspect-square object-cover rounded-lg" data-alt="A clean, minimalist medical consultation office with soft natural light and a stethoscope on a wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdpqTELt6qxZOvU80gjj26FPWvLk-sP9KnhgOJRm0HK2qTQvBgFJmiKaynJkk68EkmxdE-I40FPI_Y-041Pz8yRtwQIBrN9yzAGnucr-7JynbddVmRtHzlHDZMrWKi5iaamns1ztwIH52yAf9Va6Nf17k12pAys9KbfALGxzwgdyjYAoTYCDQPiZUbG9X6xuMIYvggK3jh1pu_ldph8Il6wtu3amQi9GSnBH2bNcIeMinVq2rYyBO15rKPJZlOhQuMb70Qg_jaDwo"/>
+</div>
+</div>
+</section>
+<!-- Primary Action -->
+<div class="flex flex-col gap-4">
+<button class="aura-gradient text-on-primary font-headline font-bold py-5 rounded-lg editorial-shadow flex items-center justify-center gap-3 transition-transform active:scale-95 duration-200">
+<span>Send to Kry</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">arrow_forward</span>
+</button>
+<button class="bg-surface-container-highest text-on-surface-variant font-headline font-bold py-4 rounded-lg flex items-center justify-center gap-2 hover:bg-surface-dim transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-lg">history</span>
+<span>View Recorded Waveform</span>
+</button>
+</div>
+<!-- Contextual Help -->
+<p class="text-center mt-12 text-sm text-on-surface-variant/60 font-medium">
+            If you are experiencing chest pain or shortness of breath,<br/>please contact emergency services immediately.
+        </p>
+</main>
+<!-- BottomNavBar - Suppressed because this is a focused Task/Result destination -->
+<!-- Ghost FAB for quick support (Optional, but adhering to shell rules: Suppressed on Details/Transactional) -->
+</body></html>

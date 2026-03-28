@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed-variant": "#48464c",
+              "secondary": "#6a577b",
+              "background": "#fbf8fd",
+              "on-background": "#1b1b1f",
+              "surface-container": "#f0edf2",
+              "on-primary-fixed": "#20182a",
+              "primary": "#645a70",
+              "inverse-on-surface": "#f3f0f5",
+              "outline": "#7b757d",
+              "surface-container-high": "#eae7ec",
+              "on-surface-variant": "#4a454d",
+              "on-primary-fixed-variant": "#4c4357",
+              "surface-dim": "#dcd9de",
+              "primary-fixed-dim": "#cec2db",
+              "secondary-container": "#edd4ff",
+              "on-secondary-fixed-variant": "#523f62",
+              "surface": "#fbf8fd",
+              "on-tertiary": "#ffffff",
+              "tertiary-container": "#ccc7cf",
+              "on-surface": "#1b1b1f",
+              "on-tertiary-container": "#555359",
+              "surface-container-lowest": "#ffffff",
+              "inverse-surface": "#303034",
+              "tertiary-fixed": "#e6e1e9",
+              "tertiary": "#605d64",
+              "on-secondary-container": "#6d597d",
+              "surface-container-low": "#f5f2f7",
+              "on-primary-container": "#5a5065",
+              "surface-bright": "#fbf8fd",
+              "primary-container": "#d1c4dd",
+              "on-secondary-fixed": "#241434",
+              "primary-fixed": "#ebddf7",
+              "tertiary-fixed-dim": "#c9c5cd",
+              "secondary-fixed-dim": "#d6bee8",
+              "surface-container-highest": "#e4e1e6",
+              "surface-variant": "#e4e1e6",
+              "on-tertiary-fixed": "#1c1b20",
+              "on-secondary": "#ffffff",
+              "error-container": "#ffdad6",
+              "surface-tint": "#645a70",
+              "on-error": "#ffffff",
+              "on-error-container": "#93000a",
+              "outline-variant": "#ccc4cd",
+              "inverse-primary": "#cec2db",
+              "error": "#ba1a1a",
+              "on-primary": "#ffffff",
+              "secondary-fixed": "#f0dbff"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .pulse-aura {
+            animation: pulse-ring 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); opacity: 0.8; }
+            50% { transform: scale(1.1); opacity: 0.3; }
+            100% { transform: scale(0.95); opacity: 0.8; }
+        }
+        .soft-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-background selection:bg-primary-container">
+<!-- Top Navigation Shell (Suppressed for focused task, but TopAppBar structure maintained for identity) -->
+<nav class="sticky top-0 z-50 w-full bg-[#fbf8fd]/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-sm shadow-[#1b1b1f]/5 flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-3">
+<button class="active:scale-95 transition-transform text-[#645a70]">
+<span class="material-symbols-outlined">close</span>
+</button>
+<span class="font-['Manrope'] font-bold tracking-tight text-2xl tracking-tighter text-[#645a70]">PulseCheck</span>
+</div>
+<div class="h-10 w-10 rounded-full bg-surface-container-highest overflow-hidden">
+<img class="h-full w-full object-cover" data-alt="Close-up professional portrait of a calm woman with a serene expression, soft studio lighting on lavender background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxSNcCpn4iz8p9qxp7dyPlpoLyR9y3kNxEb-Z0JVCqFlZ1LoaPFd_e0SnELVv8nE0iQlGcIDsKA3JawOH0JzAIsMaoVitc1CpPc_eWkNC8IJ8vcqr6sVRhyfUxgqDI1J7chMgoj3LC4uILz4q-4zv0xNd4h2Bse0K4o7llLca9DqQfGdUtTBcwFkVhEqrSDArOj7B_9eIQ_IvDrXAxrt1YQtLhM8t6TMaSRMxDwwsVQVejQKcj6JuY8VUkIl0HHuueSUU0YkzkYu8"/>
+</div>
+</nav>
+<main class="min-h-[calc(100vh-160px)] flex flex-col items-center justify-center px-6 relative overflow-hidden">
+<!-- Background Atmospheric Element -->
+<div class="absolute inset-0 pointer-events-none overflow-hidden -z-10">
+<div class="absolute top-1/4 -right-20 w-80 h-80 bg-primary-fixed opacity-20 blur-[100px] rounded-full"></div>
+<div class="absolute bottom-1/4 -left-20 w-80 h-80 bg-secondary-fixed opacity-20 blur-[100px] rounded-full"></div>
+</div>
+<!-- Timer Section -->
+<div class="text-center mb-12">
+<span class="font-label text-[11px] font-medium uppercase tracking-widest text-primary/60 block mb-2">SCANNING VITAL SIGNS</span>
+<h1 class="font-headline font-extrabold text-6xl tracking-tighter text-on-background tabular-nums">00:48</h1>
+</div>
+<!-- Central Pulse Interaction -->
+<div class="relative flex items-center justify-center mb-16">
+<!-- Pulsing Rings -->
+<div class="absolute w-64 h-64 rounded-full bg-primary-fixed/30 pulse-aura"></div>
+<div class="absolute w-48 h-48 rounded-full bg-primary-container/20 pulse-aura" style="animation-delay: 1s;"></div>
+<!-- Central Icon Container -->
+<div class="relative w-36 h-36 bg-gradient-to-br from-primary to-primary-container rounded-full flex items-center justify-center shadow-xl shadow-primary/20 soft-float">
+<span class="material-symbols-outlined text-white text-6xl" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+</div>
+<!-- Content Details -->
+<div class="max-w-xs w-full text-center space-y-4">
+<div class="inline-flex items-center gap-2 px-4 py-2 bg-secondary-fixed text-on-secondary-fixed-variant rounded-full text-sm font-medium">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                Recording in progress...
+            </div>
+<p class="text-on-surface-variant text-sm leading-relaxed px-4">
+                Keep your finger steady on the sensor and breathe naturally.
+            </p>
+</div>
+<!-- Visualizer Area -->
+<div class="absolute bottom-12 left-0 w-full px-6">
+<div class="h-24 w-full flex items-end justify-center gap-1.5 overflow-hidden">
+<!-- Randomized Wave Height Mockup -->
+<div class="w-1.5 bg-primary-container/40 rounded-full transition-all duration-700 h-[20%]"></div>
+<div class="w-1.5 bg-primary-container/50 rounded-full transition-all duration-700 h-[40%]"></div>
+<div class="w-1.5 bg-primary-container/60 rounded-full transition-all duration-700 h-[30%]"></div>
+<div class="w-1.5 bg-primary-container/70 rounded-full transition-all duration-700 h-[60%]"></div>
+<div class="w-1.5 bg-primary rounded-full transition-all duration-700 h-[80%]"></div>
+<div class="w-1.5 bg-primary-container/70 rounded-full transition-all duration-700 h-[50%]"></div>
+<div class="w-1.5 bg-primary-container/60 rounded-full transition-all duration-700 h-[90%]"></div>
+<div class="w-1.5 bg-primary-container/50 rounded-full transition-all duration-700 h-[40%]"></div>
+<div class="w-1.5 bg-primary-container/40 rounded-full transition-all duration-700 h-[20%]"></div>
+<div class="w-1.5 bg-primary-container/50 rounded-full transition-all duration-700 h-[40%]"></div>
+<div class="w-1.5 bg-primary-container/60 rounded-full transition-all duration-700 h-[30%]"></div>
+<div class="w-1.5 bg-primary-container/70 rounded-full transition-all duration-700 h-[60%]"></div>
+<div class="w-1.5 bg-primary rounded-full transition-all duration-700 h-[70%]"></div>
+<div class="w-1.5 bg-primary-container/70 rounded-full transition-all duration-700 h-[40%]"></div>
+<div class="w-1.5 bg-primary-container/60 rounded-full transition-all duration-700 h-[90%]"></div>
+<div class="w-1.5 bg-primary-container/50 rounded-full transition-all duration-700 h-[30%]"></div>
+<div class="w-1.5 bg-primary-container/40 rounded-full transition-all duration-700 h-[20%]"></div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Shell -->
+<footer class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-[#fbf8fd]/80 dark:bg-slate-950/80 backdrop-blur-xl rounded-t-[2rem] border-t border-[#ccc4cd]/20 shadow-[0_-4px_24px_rgba(27,27,31,0.04)]">
+<button class="flex flex-col items-center justify-center text-[#645a70]/50 dark:text-[#d1c4dd]/40 px-5 py-2 hover:bg-[#f5f2f7] transition-colors active:scale-90 transition-all duration-300 ease-out">
+<span class="material-symbols-outlined mb-1">dashboard</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest">Dashboard</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#645a70]/50 dark:text-[#d1c4dd]/40 px-5 py-2 hover:bg-[#f5f2f7] transition-colors active:scale-90 transition-all duration-300 ease-out">
+<span class="material-symbols-outlined mb-1">history</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest">History</span>
+</button>
+<!-- ACTIVE TAB: SCAN -->
+<button class="flex flex-col items-center justify-center bg-[#edd4ff] dark:bg-purple-900/40 text-[#6d597d] dark:text-[#f0dbff] rounded-full px-5 py-2 transition-colors active:scale-90 transition-all duration-300 ease-out">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">qr_code_scanner</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest">Scan</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#645a70]/50 dark:text-[#d1c4dd]/40 px-5 py-2 hover:bg-[#f5f2f7] transition-colors active:scale-90 transition-all duration-300 ease-out">
+<span class="material-symbols-outlined mb-1">analytics</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest">Analysis</span>
+</button>
+</footer>
+</body></html>

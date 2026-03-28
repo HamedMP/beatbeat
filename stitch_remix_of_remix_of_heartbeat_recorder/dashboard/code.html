@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed-variant": "#48464c",
+              "secondary": "#6a577b",
+              "background": "#fbf8fd",
+              "on-background": "#1b1b1f",
+              "surface-container": "#f0edf2",
+              "on-primary-fixed": "#20182a",
+              "primary": "#645a70",
+              "inverse-on-surface": "#f3f0f5",
+              "outline": "#7b757d",
+              "surface-container-high": "#eae7ec",
+              "on-surface-variant": "#4a454d",
+              "on-primary-fixed-variant": "#4c4357",
+              "surface-dim": "#dcd9de",
+              "primary-fixed-dim": "#cec2db",
+              "secondary-container": "#edd4ff",
+              "on-secondary-fixed-variant": "#523f62",
+              "surface": "#fbf8fd",
+              "on-tertiary": "#ffffff",
+              "tertiary-container": "#ccc7cf",
+              "on-surface": "#1b1b1f",
+              "on-tertiary-container": "#555359",
+              "surface-container-lowest": "#ffffff",
+              "inverse-surface": "#303034",
+              "tertiary-fixed": "#e6e1e9",
+              "tertiary": "#605d64",
+              "on-secondary-container": "#6d597d",
+              "surface-container-low": "#f5f2f7",
+              "on-primary-container": "#5a5065",
+              "surface-bright": "#fbf8fd",
+              "primary-container": "#d1c4dd",
+              "on-secondary-fixed": "#241434",
+              "primary-fixed": "#ebddf7",
+              "tertiary-fixed-dim": "#c9c5cd",
+              "secondary-fixed-dim": "#d6bee8",
+              "surface-container-highest": "#e4e1e6",
+              "surface-variant": "#e4e1e6",
+              "on-tertiary-fixed": "#1c1b20",
+              "on-secondary": "#ffffff",
+              "error-container": "#ffdad6",
+              "surface-tint": "#645a70",
+              "on-error": "#ffffff",
+              "on-error-container": "#93000a",
+              "outline-variant": "#ccc4cd",
+              "inverse-primary": "#cec2db",
+              "error": "#ba1a1a",
+              "on-primary": "#ffffff",
+              "secondary-fixed": "#f0dbff"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fbf8fd;
+            font-family: 'Inter', sans-serif;
+            color: #1b1b1f;
+        }
+        .aura-header {
+            background: rgba(235, 221, 247, 0.4);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<nav class="sticky top-0 z-50 w-full bg-[#fbf8fd]/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-sm shadow-[#1b1b1f]/5 flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-primary-container">
+<img class="w-full h-full object-cover" data-alt="portrait of a calm woman in a soft purple studio with professional lighting and clean minimal background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBboSUYAOvMn0KI9AiVBmqu-HD_6k5DXvMPJYAm3gslshYlZaHD5n9ZsWnP_sJOdQEljG0biH7-CamCBo9o2RpOuErJE5AqaQRAjHBuHsRV6cqVV0I_xR0k5MjRCGnwqqiC1lzf4aXvXWIuG8ShMkRqeRycPWfjS4SHYIVK2FPDu4PBNAcQcj8-iC4JQei_FpYM8QecVWXq1TOPk8D44xoC550755IJk_9eA1lU1NXhO_aRbYDwKIEO6UJOULbibeB1kN6UXUH1Ek0"/>
+</div>
+<span class="font-['Manrope'] font-extrabold tracking-tighter text-2xl text-[#645a70] dark:text-[#d1c4dd]">PulseCheck</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-[#645a70] dark:text-[#d1c4dd] hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</nav>
+<main class="max-w-2xl mx-auto px-6 pt-8 space-y-12">
+<!-- Hero Section: Start Scan CTA -->
+<section class="relative">
+<div class="rounded-xl overflow-hidden bg-gradient-to-br from-primary to-secondary p-8 text-on-primary shadow-lg relative group overflow-hidden">
+<!-- Abstract Grain/Light Texture -->
+<div class="absolute inset-0 opacity-20 pointer-events-none">
+<img class="w-full h-full object-cover mix-blend-overlay" data-alt="abstract flowing gradients of deep plum and lavender with soft grain texture and organic shapes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2oSLh9huFpFtEKHLSt-wkSJ7Y5I4yKkMoW29kLDxEKjuAkW3g2dWLc7EXHYbzYH47eXJ4ookjE4dkZ72a3RT_i8dSAUim9-3CD6WQfys-tHCdEqs5oWwHCVCqvtrF5rKGZRJtawVZ-nYQ6L2In1J1umvnK5yA21kmAI5v8vqIh-XDp0SAKlZOvttvhJb3svyDTDdC3_zPxotJnyfc0ZrM9jYY6wzWA4pdQu1dIZdU_fI3uPErzhp2WjBHiSJJ3THTaJQNvDJ2Q1c"/>
+</div>
+<div class="relative z-10 space-y-6">
+<div class="space-y-2">
+<span class="font-label text-xs uppercase tracking-[0.2em] opacity-80">Heart Health Monitoring</span>
+<h1 class="font-headline text-4xl font-extrabold tracking-tight leading-none">Ready for your daily check?</h1>
+<p class="font-body text-sm opacity-90 max-w-xs leading-relaxed">Place your finger on the camera lens for a 30-second heart rate and rhythm analysis.</p>
+</div>
+<button class="flex items-center gap-3 bg-surface-container-lowest text-primary font-bold py-4 px-8 rounded-full shadow-xl hover:shadow-2xl transition-all duration-300 active:scale-95 group">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">qr_code_scanner</span>
+<span class="font-headline tracking-tight">Start Scan</span>
+</button>
+</div>
+<!-- Decorative Element -->
+<div class="absolute top-[-20%] right-[-10%] w-48 h-48 bg-white/10 rounded-full blur-3xl group-hover:bg-white/20 transition-all duration-700"></div>
+</div>
+</section>
+<!-- Recent Activity Section -->
+<section class="space-y-6">
+<div class="flex items-baseline justify-between px-2">
+<h2 class="font-headline text-2xl font-bold tracking-tight text-on-background">Recent Activity</h2>
+<button class="font-label text-xs font-semibold uppercase tracking-widest text-primary hover:opacity-70 transition-opacity">View All</button>
+</div>
+<div class="space-y-4">
+<!-- Activity Item 1 -->
+<div class="bg-surface-container-low rounded-xl p-5 flex items-center justify-between group cursor-pointer hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-5">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<p class="font-headline font-bold text-on-surface">Normal Rhythm</p>
+<span class="bg-[#d1e9cf] text-[#143212] text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-tighter">Healthy</span>
+</div>
+<p class="font-body text-xs text-on-surface-variant">Today, 08:42 AM • 72 BPM</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="p-2 rounded-full hover:bg-surface-container-highest text-primary transition-colors flex items-center gap-1">
+<span class="font-label text-[10px] font-bold uppercase hidden md:inline">Send to Kry</span>
+<span class="material-symbols-outlined text-xl">send</span>
+</button>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">chevron_right</span>
+</div>
+</div>
+<!-- Activity Item 2 -->
+<div class="bg-surface-container-low rounded-xl p-5 flex items-center justify-between group cursor-pointer hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-5">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">history</span>
+</div>
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<p class="font-headline font-bold text-on-surface">Normal Rhythm</p>
+<span class="bg-[#d1e9cf] text-[#143212] text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-tighter">Healthy</span>
+</div>
+<p class="font-body text-xs text-on-surface-variant">Yesterday, 09:15 PM • 68 BPM</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="p-2 rounded-full hover:bg-surface-container-highest text-primary transition-colors flex items-center gap-1">
+<span class="font-label text-[10px] font-bold uppercase hidden md:inline">Send to Kry</span>
+<span class="material-symbols-outlined text-xl">send</span>
+</button>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">chevron_right</span>
+</div>
+</div>
+<!-- Activity Item 3 (Warning Case) -->
+<div class="bg-surface-container-low rounded-xl p-5 flex items-center justify-between group cursor-pointer hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-5">
+<div class="w-12 h-12 rounded-full bg-error-container flex items-center justify-center text-on-error-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<p class="font-headline font-bold text-on-surface">Elevated Heart Rate</p>
+<span class="bg-error-container text-on-error-container text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-tighter">Action Required</span>
+</div>
+<p class="font-body text-xs text-on-surface-variant">Sep 24, 02:30 PM • 108 BPM</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="p-2 rounded-full hover:bg-surface-container-highest text-primary transition-colors flex items-center gap-1">
+<span class="font-label text-[10px] font-bold uppercase hidden md:inline">Send to Kry</span>
+<span class="material-symbols-outlined text-xl">send</span>
+</button>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">chevron_right</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Asymmetric Bento-style Card: Health Tip -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="bg-secondary-container/30 rounded-xl p-6 flex flex-col justify-between aspect-square md:aspect-auto">
+<span class="material-symbols-outlined text-3xl text-primary">spa</span>
+<div class="space-y-2">
+<h3 class="font-headline font-bold text-lg leading-tight">Lowering Stress Naturally</h3>
+<p class="font-body text-xs text-on-secondary-container/80 leading-relaxed">Discover 5-minute breathing techniques that sync your heart rhythm.</p>
+</div>
+<button class="w-fit text-primary font-bold text-xs uppercase tracking-widest mt-4">Read Guide</button>
+</div>
+<div class="bg-surface-container-low rounded-xl overflow-hidden relative group h-48 md:h-full">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="peaceful indoor scene with yoga mat and soft morning light streaming through a window with sheer curtains" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDALq2YlBs4GFsp9k3rUzNElyzx9lSXv9HAppihL2Sf2II8EY3xnocdErKcaynURtLseLjL5cs4i_Z5nbIShfrDH1S-1aVmiov--yc8StKYNpiWjzDIrG7Su4mKkfP7dfOiHGkVVPgG_Zvgj0guQPNElJ6-_XaP3I1CEslqAtQRRu6ton9lfseNo8MzWeQwNxOSXkKT_MkRNj-z5T2fEAXN3DTsiy2JlVc3AXgYbFsXfn9ETgU4W7rRyz3gOagN3h6PyB2DPztidRw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-6">
+<p class="text-white font-headline font-bold">Your Wellness Journey</p>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-[#fbf8fd]/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-[0_-4px_24px_rgba(27,27,31,0.04)] rounded-t-[2rem] border-t border-[#ccc4cd]/20">
+<!-- Dashboard (Active) -->
+<a class="flex flex-col items-center justify-center bg-[#edd4ff] dark:bg-purple-900/40 text-[#6d597d] dark:text-[#f0dbff] rounded-full px-5 py-2 active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest mt-0.5">Dashboard</span>
+</a>
+<!-- History -->
+<a class="flex flex-col items-center justify-center text-[#645a70]/50 dark:text-[#d1c4dd]/40 px-5 py-2 hover:bg-[#f5f2f7] dark:hover:bg-slate-800 transition-colors active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined text-2xl">history</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest mt-0.5">History</span>
+</a>
+<!-- Scan -->
+<a class="flex flex-col items-center justify-center text-[#645a70]/50 dark:text-[#d1c4dd]/40 px-5 py-2 hover:bg-[#f5f2f7] dark:hover:bg-slate-800 transition-colors active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined text-2xl">qr_code_scanner</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest mt-0.5">Scan</span>
+</a>
+<!-- Analysis -->
+<a class="flex flex-col items-center justify-center text-[#645a70]/50 dark:text-[#d1c4dd]/40 px-5 py-2 hover:bg-[#f5f2f7] dark:hover:bg-slate-800 transition-colors active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined text-2xl">analytics</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest mt-0.5">Analysis</span>
+</a>
+</nav>
+</body></html>

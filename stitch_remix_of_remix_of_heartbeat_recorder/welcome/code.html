@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PulseCheck - Listen to your heart</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed-variant": "#48464c",
+              "secondary": "#6a577b",
+              "background": "#fbf8fd",
+              "on-background": "#1b1b1f",
+              "surface-container": "#f0edf2",
+              "on-primary-fixed": "#20182a",
+              "primary": "#645a70",
+              "inverse-on-surface": "#f3f0f5",
+              "outline": "#7b757d",
+              "surface-container-high": "#eae7ec",
+              "on-surface-variant": "#4a454d",
+              "on-primary-fixed-variant": "#4c4357",
+              "surface-dim": "#dcd9de",
+              "primary-fixed-dim": "#cec2db",
+              "secondary-container": "#edd4ff",
+              "on-secondary-fixed-variant": "#523f62",
+              "surface": "#fbf8fd",
+              "on-tertiary": "#ffffff",
+              "tertiary-container": "#ccc7cf",
+              "on-surface": "#1b1b1f",
+              "on-tertiary-container": "#555359",
+              "surface-container-lowest": "#ffffff",
+              "inverse-surface": "#303034",
+              "tertiary-fixed": "#e6e1e9",
+              "tertiary": "#605d64",
+              "on-secondary-container": "#6d597d",
+              "surface-container-low": "#f5f2f7",
+              "on-primary-container": "#5a5065",
+              "surface-bright": "#fbf8fd",
+              "primary-container": "#d1c4dd",
+              "on-secondary-fixed": "#241434",
+              "primary-fixed": "#ebddf7",
+              "tertiary-fixed-dim": "#c9c5cd",
+              "secondary-fixed-dim": "#d6bee8",
+              "surface-container-highest": "#e4e1e6",
+              "surface-variant": "#e4e1e6",
+              "on-tertiary-fixed": "#1c1b20",
+              "on-secondary": "#ffffff",
+              "error-container": "#ffdad6",
+              "surface-tint": "#645a70",
+              "on-error": "#ffffff",
+              "on-error-container": "#93000a",
+              "outline-variant": "#ccc4cd",
+              "inverse-primary": "#cec2db",
+              "error": "#ba1a1a",
+              "on-primary": "#ffffff",
+              "secondary-fixed": "#f0dbff"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        background-color: #fbf8fd;
+        color: #1b1b1f;
+      }
+      /* Custom mask for editorial feel */
+      .asymmetric-mask {
+        mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation (Shell suppressed for Onboarding/Welcome but keeping Brand Identity) -->
+<header class="sticky top-0 z-50 w-full bg-[#fbf8fd]/80 backdrop-blur-xl">
+<div class="flex items-center justify-between px-6 md:px-12 py-6 w-full max-w-7xl mx-auto">
+<div class="text-2xl font-extrabold tracking-tighter text-[#645a70] font-headline">
+                PulseCheck
+            </div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-sm font-label uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="#">Philosophy</a>
+<a class="text-sm font-label uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="#">Technology</a>
+<button class="bg-secondary-container text-on-secondary-container px-6 py-2 rounded-full font-medium transition-transform active:scale-95">
+                    Sign In
+                </button>
+</div>
+</div>
+</header>
+<main class="relative overflow-hidden">
+<!-- Hero Section: Editorial & Asymmetrical -->
+<section class="max-w-7xl mx-auto px-6 md:px-12 pt-12 md:pt-24 pb-32 flex flex-col md:flex-row items-center gap-16">
+<!-- Content Area -->
+<div class="w-full md:w-1/2 space-y-8 order-2 md:order-1">
+<div class="space-y-4">
+<span class="inline-block px-4 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant text-xs font-label uppercase tracking-[0.15em] font-semibold">
+                        Medical Intelligence
+                    </span>
+<h1 class="text-6xl md:text-8xl font-headline font-extrabold text-on-background tracking-tighter leading-[0.95]">
+                        Listen to your <span class="text-primary italic">heart.</span>
+</h1>
+<p class="text-xl md:text-2xl text-on-surface-variant font-body leading-relaxed max-w-lg">
+                        PulseCheck utilizes advanced ML algorithms to detect subtle cardiac patterns, providing clinical-grade health insights from the palm of your hand.
+                    </p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<button class="px-10 py-5 rounded-full bg-gradient-to-br from-primary to-primary-container text-on-primary font-headline font-bold text-lg shadow-xl shadow-primary/10 hover:shadow-primary/20 transition-all active:scale-95">
+                        Get Started
+                    </button>
+<button class="px-10 py-5 rounded-full bg-surface-container-low text-on-surface-variant font-headline font-bold text-lg hover:bg-surface-container-high transition-all active:scale-95">
+                        Watch the Film
+                    </button>
+</div>
+<!-- Trust Metrics / Bento elements in editorial style -->
+<div class="grid grid-cols-2 gap-4 pt-12 border-t border-outline-variant/20">
+<div>
+<p class="text-3xl font-headline font-extrabold text-primary">99.8%</p>
+<p class="text-xs font-label uppercase tracking-widest text-on-surface-variant/70 mt-1">Detection Accuracy</p>
+</div>
+<div>
+<p class="text-3xl font-headline font-extrabold text-primary">24/7</p>
+<p class="text-xs font-label uppercase tracking-widest text-on-surface-variant/70 mt-1">Passive Monitoring</p>
+</div>
+</div>
+</div>
+<!-- Imagery Area: Large High-End Illustration/Photo -->
+<div class="w-full md:w-1/2 order-1 md:order-2">
+<div class="relative group">
+<!-- Decorate Blobs for Aura Clinical feel -->
+<div class="absolute -top-20 -right-20 w-80 h-80 bg-primary-fixed/30 rounded-full blur-[100px]"></div>
+<div class="absolute -bottom-20 -left-20 w-80 h-80 bg-secondary-fixed/30 rounded-full blur-[100px]"></div>
+<!-- Main Image Container -->
+<div class="relative z-10 rounded-xl overflow-hidden shadow-2xl shadow-on-surface/5 bg-surface-container-low p-2">
+<img alt="Medical Technology" class="w-full h-[500px] md:h-[650px] object-cover rounded-lg" data-alt="Close-up of a high-tech medical heart rate monitor showing soft purple light waves against a clean minimalist clinical background in soft cloud tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6SXWrdkMkl4leMrnG6_45wUOpuL1oH1FUQ8lWeNAVjr3NoeXRLYZuor_JhpZyt_UOp2MAgP6WPV2kHj77h5eGy7OtxwhvJuXg5uJba57IjsWDHqZGlpgJMsl1xCyrZqBuLOkzZia-2LM-z9KWJPDdjktNHn7DNgGLW6o4z7vaqQmb1M8p0hP8zXGqJQoghFNqVjkCwsT8De2hqyHT2-H15yIWcRynJLR8pFr-ljQz5mCSjLTtwqq5Zx4bJVQGS3mO_hegh83QnOM"/>
+<!-- Floating Glass Card -->
+<div class="absolute bottom-8 left-8 right-8 p-6 bg-surface/60 backdrop-blur-2xl rounded-xl border border-white/20 shadow-lg flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-white">
+<span class="material-symbols-outlined" data-icon="ecg_heart">ecg_heart</span>
+</div>
+<div>
+<p class="text-sm font-label uppercase tracking-widest text-on-surface-variant">Live Analysis</p>
+<p class="text-lg font-headline font-bold text-on-surface">Sinus Rhythm Confirmed</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Value Proposition Bento Grid -->
+<section class="bg-surface-container-low py-32 px-6 md:px-12">
+<div class="max-w-7xl mx-auto">
+<div class="mb-16 space-y-4 max-w-2xl">
+<h2 class="text-4xl md:text-5xl font-headline font-extrabold tracking-tight text-on-surface">
+                        Designed for clinical clarity. Built for everyday life.
+                    </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Feature Card 1 -->
+<div class="md:col-span-8 bg-surface-container-lowest p-10 rounded-lg flex flex-col justify-between group overflow-hidden relative">
+<div class="relative z-10 space-y-4">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="analytics">analytics</span>
+<h3 class="text-3xl font-headline font-extrabold">Deep Biomarker Analysis</h3>
+<p class="text-lg text-on-surface-variant max-w-md leading-relaxed">
+                                Our proprietary engine tracks thousands of data points per minute, identifying trends before they become symptoms.
+                            </p>
+</div>
+<div class="absolute -right-10 -bottom-10 w-64 h-64 bg-primary-fixed/20 rounded-full group-hover:scale-110 transition-transform duration-700"></div>
+</div>
+<!-- Feature Card 2 -->
+<div class="md:col-span-4 bg-secondary-container p-10 rounded-lg flex flex-col justify-between text-on-secondary-container">
+<div class="space-y-4">
+<span class="material-symbols-outlined text-4xl" data-icon="lock">lock</span>
+<h3 class="text-2xl font-headline font-extrabold">Vault-Grade Security</h3>
+<p class="font-body opacity-80">
+                                Your health data is encrypted at rest and in transit. You own your data, period.
+                            </p>
+</div>
+</div>
+<!-- Feature Card 3 -->
+<div class="md:col-span-4 bg-primary p-10 rounded-lg flex flex-col justify-between text-on-primary">
+<div class="space-y-4">
+<span class="material-symbols-outlined text-4xl" data-icon="notifications_active">notifications_active</span>
+<h3 class="text-2xl font-headline font-extrabold">Proactive Alerts</h3>
+<p class="font-body opacity-80">
+                                Real-time notifications for irregular rhythms and cardiac anomalies.
+                            </p>
+</div>
+</div>
+<!-- Feature Card 4 -->
+<div class="md:col-span-8 bg-surface-container-highest p-10 rounded-lg flex items-center gap-8 group">
+<div class="flex-1 space-y-4">
+<h3 class="text-3xl font-headline font-extrabold">Seamless Integration</h3>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                                Connects effortlessly with your existing wearable ecosystem and healthcare provider portal.
+                            </p>
+</div>
+<div class="hidden sm:block w-32 h-32 rounded-full overflow-hidden border-4 border-white/50">
+<img alt="Wellness" class="w-full h-full object-cover" data-alt="Close up of a smart watch displaying health metrics on a person's wrist in a bright airy studio environment with soft purple lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEBfnGJp8ePACaKoznLNIOMkcdeuOv2TIuN_f_sxWOr2jm0pcS9izM3tu0gbauOL5IIoLb5VuaTpgWKHqBLa6l1FJaH_LUOs9LUKhSU3w76LRe2h_wYLkNC1F-rheqzlF3_RgSo8WN-BaS4AiILo4XfuYcmr8GSvPoQCLQ0K4D5dqJo1Lrt-Iysrl4hud9dbWC91LRlxwncORgz5mI7KfcyRvL6vn98HxzTN1aYuXg706D6VCVkUxigzkDLMFPEXzx6Nn62bSoAz8"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA Section -->
+<section class="py-32 px-6 text-center bg-surface relative overflow-hidden">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-px bg-gradient-to-r from-transparent via-outline-variant/30 to-transparent"></div>
+<div class="max-w-3xl mx-auto space-y-12">
+<h2 class="text-5xl md:text-7xl font-headline font-extrabold tracking-tighter text-on-surface leading-tight">
+                    Start your journey to <br/><span class="text-primary">serene health.</span>
+</h2>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+<button class="w-full sm:w-auto px-12 py-6 rounded-full bg-on-background text-background font-headline font-bold text-xl hover:opacity-90 transition-opacity">
+                        Begin Scan
+                    </button>
+<p class="text-sm font-label uppercase tracking-widest text-on-surface-variant font-medium">
+                        Free for 30 days. No commitment.
+                    </p>
+</div>
+</div>
+</section>
+</main>
+<!-- Simple Editorial Footer -->
+<footer class="bg-background py-16 px-6 border-t border-outline-variant/10">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-12">
+<div class="space-y-4">
+<div class="text-2xl font-extrabold tracking-tighter text-[#645a70] font-headline">
+                    PulseCheck
+                </div>
+<p class="text-on-surface-variant/60 max-w-xs text-sm">
+                    Empowering human health through advanced clinical intelligence and serene design principles.
+                </p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-12">
+<div class="space-y-4">
+<p class="text-[10px] font-label uppercase tracking-[0.2em] font-bold text-on-surface">Product</p>
+<ul class="space-y-2 text-sm text-on-surface-variant/80">
+<li><a class="hover:text-primary" href="#">Analysis</a></li>
+<li><a class="hover:text-primary" href="#">Security</a></li>
+<li><a class="hover:text-primary" href="#">Integrations</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<p class="text-[10px] font-label uppercase tracking-[0.2em] font-bold text-on-surface">Company</p>
+<ul class="space-y-2 text-sm text-on-surface-variant/80">
+<li><a class="hover:text-primary" href="#">Philosophy</a></li>
+<li><a class="hover:text-primary" href="#">Clinical Trial</a></li>
+<li><a class="hover:text-primary" href="#">Ethics</a></li>
+</ul>
+</div>
+<div class="space-y-4 hidden sm:block">
+<p class="text-[10px] font-label uppercase tracking-[0.2em] font-bold text-on-surface">Connect</p>
+<ul class="space-y-2 text-sm text-on-surface-variant/80">
+<li><a class="hover:text-primary" href="#">Twitter</a></li>
+<li><a class="hover:text-primary" href="#">Support</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-outline-variant/10 flex justify-between items-center">
+<p class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant/40">© 2024 PulseCheck Intelligence Inc.</p>
+<div class="flex gap-4">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="w-2 h-2 rounded-full bg-primary/40"></span>
+<span class="w-2 h-2 rounded-full bg-primary/10"></span>
+</div>
+</div>
+</footer>
+</body></html>
