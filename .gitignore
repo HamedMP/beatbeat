@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+wheels/
+.venv/
+
+# Data (large files)
+data/
+ml/data/
+ml/output/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# uv
+.python-version
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
